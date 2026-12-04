@@ -100,7 +100,7 @@ The title-bar version comes from an `X-Docker-Version` response header this imag
 | qBittorrent | 5.3.1 | same |
 | libtorrent | 2.1.3 | same |
 | Boost | 1.92.0 | same |
-| OpenVPN | 2.7.9 | same |
+| OpenVPN | 2.7.10 | same |
 | WireGuard | 1.0.20260223 | same |
 | IPTables | 1.8.13 | same |
 | Python 3 | Alpine 3.24 default (required by qBittorrent search plugins) | same |
