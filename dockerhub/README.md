@@ -155,11 +155,11 @@ Available in **Community Applications**: search for `pia-qbittorrent`.
 
 | Component | Stable (`latest`) | Beta (`beta`) |
 |-----------|---------|---------|
-| Alpine Linux | 3.24 | same |
+| Alpine Linux | 3.25 | same |
 | qBittorrent | 5.3.1 | same |
 | libtorrent | 2.1.3 | same |
 | Boost | 1.93.0 | same |
-| Python 3 | Alpine 3.24 default (required by qBittorrent search plugins) | same |
+| Python 3 | Alpine 3.25 default (required by qBittorrent search plugins) | same |
 
 ## Versioning
 
