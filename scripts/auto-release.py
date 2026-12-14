@@ -7,7 +7,7 @@
                                     the publish workflow and open an issue.
   auto-release.py stable            releases :latest when anything in it is out of date:
                                     a newer stable qBittorrent (tag vX.Y.Z), or a newer
-                                    libtorrent 2.1.x / Boost / Ninja, a newer Alpine point
+                                    libtorrent 2.1.x / Ninja, a newer Alpine point
                                     release or newer Alpine packages than the published
                                     image has (tag vX.Y.Z-N, a rebuild). Needs docker.
   auto-release.py promote [X.Y.Z]   manual: a stable qBittorrent version (default: beta's
@@ -400,7 +400,11 @@ def cmd_stable():
         closes.append(f'qBittorrent {qbt} is available')
         print(f'stable: qBittorrent {current} -> {qbt}')
 
-    for name, pin_re, repo, tag_re in cc.MASTER[1:]:          # libtorrent 2.1.x, Boost, Ninja
+    for name, pin_re, repo, tag_re in cc.MASTER[1:]:          # libtorrent 2.1.x, Ninja
+        if name == 'Boost':
+            # Not automatic: Boost 1.93 made charconv a compiled library, which this
+            # header-only build cannot link. A new Boost gets a component-check issue.
+            continue
         old = pin(new_df, pin_re, name)
         newest = cc.latest(repo, tag_re, False)
         if not newest or cc.key(newest[0]) <= cc.key(old):
