@@ -167,8 +167,8 @@ Image tags follow the bundled qBittorrent version. Fixes released between qBitto
 
 ## What's new
 
-**5.3.1-21** (latest)
-- Rebuilt with Alpine 3.25.0 and current Alpine packages.
+**5.3.1-22** (latest)
+- Rebuilt with current Alpine packages.
 
 ### Recent highlights
 
