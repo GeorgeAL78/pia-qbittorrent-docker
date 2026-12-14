@@ -158,7 +158,7 @@ Available in **Community Applications**: search for `pia-qbittorrent`.
 | Alpine Linux | 3.25 | same |
 | qBittorrent | 5.3.1 | same |
 | libtorrent | 2.1.3 | same |
-| Boost | 1.93.0 | same |
+| Boost | 1.92.0 | same |
 | Python 3 | Alpine 3.25 default (required by qBittorrent search plugins) | same |
 
 ## Versioning
@@ -168,7 +168,7 @@ Image tags follow the bundled qBittorrent version. Fixes released between qBitto
 ## What's new
 
 **5.3.1-21** (latest)
-- Rebuilt with Boost 1.93.0 and current Alpine packages.
+- Rebuilt with Alpine 3.25.0 and current Alpine packages.
 
 ### Recent highlights
 
