@@ -24,7 +24,8 @@ EXPOSE 8888
 ENV DEBIAN_FRONTEND=noninteractive
 
 # Ok lets install everything
-RUN apk add --no-cache -t .build-deps autoconf automake build-base cmake git libtool linux-headers perl pkgconf python3-dev re2c tar unzip icu-dev openssl-dev qt6-qtbase-dev qt6-qtbase-private-dev qt6-qttools-dev zlib-dev qt6-qtsvg-dev && \
+RUN apk upgrade --no-cache && \
+	apk add --no-cache -t .build-deps autoconf automake build-base cmake git libtool linux-headers perl pkgconf python3-dev re2c tar unzip icu-dev openssl-dev qt6-qtbase-dev qt6-qtbase-private-dev qt6-qttools-dev zlib-dev qt6-qtsvg-dev && \
 	apk add --no-cache ca-certificates libressl qt6-qtbase qt6-qtbase-sqlite iptables iptables-legacy openvpn wireguard-tools bind-tools python3 doas tzdata curl jq && \
   if [ ! -e /usr/bin/python ]; then ln -sf python3 /usr/bin/python ; fi && \
   curl -sSL --retry 5 https://github.com/boostorg/boost/releases/download/boost-1.92.0/boost-1.92.0-b2-nodocs.tar.gz | tar xzC /tmp && \
