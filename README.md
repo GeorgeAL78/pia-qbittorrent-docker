@@ -97,7 +97,7 @@ The title-bar version comes from an `X-Docker-Version` response header this imag
 | Component | Stable (`latest`) | Beta (`beta`) |
 |-----------|---------|---------|
 | Alpine Linux | 3.25 | same |
-| qBittorrent | 5.3.1 | 5.3.2 |
+| qBittorrent | 5.3.2 | same |
 | libtorrent | 2.1.3 | same |
 | Boost | 1.92.0 | same |
 | OpenVPN | 2.7.10 | same |
